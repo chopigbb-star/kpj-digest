@@ -121,6 +121,7 @@
    5476
   ],
   "2026-11": [
+   5481,
    5480
   ]
  },
@@ -692,6 +693,14 @@
    "promptVersion": 3,
    "articles": 7,
    "issueTheme": "구강질환 (구내염·구순포진·구각염 I)"
+  },
+  "5481": {
+   "date": "2026-11-09",
+   "issueNo": 324,
+   "issueTheme": "구강질환Ⅱ 잇몸병과 치통",
+   "splitPages": true,
+   "promptVersion": 3,
+   "articles": 6
   }
  }
 }
