@@ -121,6 +121,7 @@
    5476
   ],
   "2026-11": [
+   5482,
    5481,
    5480
   ]
@@ -701,6 +702,14 @@
    "splitPages": true,
    "promptVersion": 3,
    "articles": 6
+  },
+  "5482": {
+   "date": "2026-11-16",
+   "issueNo": 325,
+   "issueTheme": "구강질환Ⅲ 충치·구취·구강건조증",
+   "splitPages": true,
+   "promptVersion": 3,
+   "articles": 8
   }
  }
 }
