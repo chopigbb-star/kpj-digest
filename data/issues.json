@@ -121,6 +121,7 @@
    5476
   ],
   "2026-11": [
+   5483,
    5482,
    5481,
    5480
@@ -710,6 +711,14 @@
    "splitPages": true,
    "promptVersion": 3,
    "articles": 8
+  },
+  "5483": {
+   "date": "2026-11-23",
+   "issueNo": 326,
+   "issueTheme": "구강질환IV 약물 유발성 구강질환과 치과 시술 전후 관리",
+   "splitPages": true,
+   "promptVersion": 3,
+   "articles": 6
   }
  }
 }
