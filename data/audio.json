@@ -1,41 +1,5 @@
 {
  "items": {
-  "kpj-5481-p3": {
-   "file": "kpj-5481-p3-f9dff0441ac6.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 150,
-   "hash": "f9dff0441ac6"
-  },
-  "kpj-5481-p6": {
-   "file": "kpj-5481-p6-034e7259cb7a.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 126,
-   "hash": "034e7259cb7a"
-  },
-  "kpj-5481-p8": {
-   "file": "kpj-5481-p8-94061d6b6dbe.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 142,
-   "hash": "94061d6b6dbe"
-  },
-  "kpj-5481-p10": {
-   "file": "kpj-5481-p10-f535f6d5a51b.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 142,
-   "hash": "f535f6d5a51b"
-  },
-  "kpj-5481-p17": {
-   "file": "kpj-5481-p17-689fbbb01dee.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 132,
-   "hash": "689fbbb01dee"
-  },
-  "kpj-5481-p18": {
-   "file": "kpj-5481-p18-136cbe714d59.mp3",
-   "createdAt": 1794191239040,
-   "seconds": 130,
-   "hash": "136cbe714d59"
-  },
   "kpj-5482-p3": {
    "file": "kpj-5482-p3-dc2bf0938736.mp3",
    "createdAt": 1794796623150,
@@ -164,7 +128,13 @@
   "kpj-5480-p18",
   "kpj-5480-p3",
   "kpj-5480-p6",
-  "kpj-5480-p8"
+  "kpj-5480-p8",
+  "kpj-5481-p10",
+  "kpj-5481-p17",
+  "kpj-5481-p18",
+  "kpj-5481-p3",
+  "kpj-5481-p6",
+  "kpj-5481-p8"
  ],
  "voice": "ko-KR-InJoonNeural",
  "baseUrl": "https://chopigbb-star.github.io/kpj-digest-audio/"
