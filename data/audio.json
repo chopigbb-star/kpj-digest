@@ -1,53 +1,5 @@
 {
  "items": {
-  "kpj-5482-p3": {
-   "file": "kpj-5482-p3-dc2bf0938736.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 169,
-   "hash": "dc2bf0938736"
-  },
-  "kpj-5482-p6": {
-   "file": "kpj-5482-p6-851b630300d5.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 127,
-   "hash": "851b630300d5"
-  },
-  "kpj-5482-p8": {
-   "file": "kpj-5482-p8-94b4375b2130.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 155,
-   "hash": "94b4375b2130"
-  },
-  "kpj-5482-p10": {
-   "file": "kpj-5482-p10-b9b2053a59a5.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 157,
-   "hash": "b9b2053a59a5"
-  },
-  "kpj-5482-p12": {
-   "file": "kpj-5482-p12-bbf6c3c4ba52.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 169,
-   "hash": "bbf6c3c4ba52"
-  },
-  "kpj-5482-p15": {
-   "file": "kpj-5482-p15-a719723d4e33.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 147,
-   "hash": "a719723d4e33"
-  },
-  "kpj-5482-p16": {
-   "file": "kpj-5482-p16-41699a577893.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 176,
-   "hash": "41699a577893"
-  },
-  "kpj-5482-p18": {
-   "file": "kpj-5482-p18-6eeb98ebc1cc.mp3",
-   "createdAt": 1794796623150,
-   "seconds": 134,
-   "hash": "6eeb98ebc1cc"
-  },
   "kpj-5483-p3": {
    "file": "kpj-5483-p3-8f852a14a8f4.mp3",
    "createdAt": 1795402083218,
@@ -134,7 +86,15 @@
   "kpj-5481-p18",
   "kpj-5481-p3",
   "kpj-5481-p6",
-  "kpj-5481-p8"
+  "kpj-5481-p8",
+  "kpj-5482-p10",
+  "kpj-5482-p12",
+  "kpj-5482-p15",
+  "kpj-5482-p16",
+  "kpj-5482-p18",
+  "kpj-5482-p3",
+  "kpj-5482-p6",
+  "kpj-5482-p8"
  ],
  "voice": "ko-KR-InJoonNeural",
  "baseUrl": "https://chopigbb-star.github.io/kpj-digest-audio/"
